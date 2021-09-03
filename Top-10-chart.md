@@ -1,1 +1,1 @@
-![Top 10 chart](https://imgur.com/GkNeMK2)
+https://imgur.com/GkNeMK2
