@@ -1,0 +1,1 @@
+![Pie chart](https://imgur.com/kJS8Vpg)
