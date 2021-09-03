@@ -1,1 +1,1 @@
-`https://imgur.com/kJS8Vpg`
+https://imgur.com/kJS8Vpg
