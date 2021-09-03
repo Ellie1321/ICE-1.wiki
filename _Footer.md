@@ -1,1 +1,0 @@
-![Top 10 chart](https://imgur.com/dG0jOU6)
